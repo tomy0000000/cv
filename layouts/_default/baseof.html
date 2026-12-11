@@ -14,7 +14,7 @@
 
     <title>{{ site.Params.author }}</title>
 
-    {{ $data := index site.Data site.Language.Lang }}
+    {{ $data := index hugo.Data site.Language.Lang }}
     <meta name="description" content="{{ site.Params.author }}{{ i18n "ones_cv" }}">
     <meta name="author" content="{{ site.Params.author }}" />
     <meta name="keywords" content="{{ range site.Params.keywords }}{{ . }} {{ end }}{{ with $data.keywords }}{{ range $key, $value := . }}{{ range $value }}{{ . }} {{ end }}{{ end }}{{ end }}">
