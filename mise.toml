@@ -1,4 +1,4 @@
 [tools]
 hugo = "0.172.0"
-"aqua:sass/dart-sass" = "1.109.0"
+"github:sass/dart-sass" = { version = "1.109.0", libc = "glibc" }
 pre-commit = "4.7.0"
